@@ -1,5 +1,3 @@
-# docker-vue-template-existingApp
-
 before start , please paste your vue project inside the existingApp/vue folder withou subfolders,
 
 the existing app directoy will be something like this:
