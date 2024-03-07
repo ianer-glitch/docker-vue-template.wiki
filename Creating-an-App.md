@@ -1,4 +1,3 @@
-# docker-vue-template-createApp
 
 Creating a project :
 
