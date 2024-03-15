@@ -1,5 +1,3 @@
-# Dockerizing an App
-
 ## Dockerizing for development
 
 The key for use a vue app in a container is share volumes between the host and container.
