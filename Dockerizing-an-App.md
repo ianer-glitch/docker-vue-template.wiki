@@ -2,7 +2,7 @@
 
 ## Dockerizing for development
 
-The key for use a vueapp in a contair is share the host volume to container volume,
+The key for use a vue app in a container is share volumes between the host and container.
 
 so all the files from project are shared between it.
 
@@ -56,9 +56,9 @@ sudo ./dev.bash npm run dev
 
 ### Configure auto reload
 
-using inside the containers means that we need ensure that vite’s port match the container port and force the server to reload in case of changes
+using inside the containers means that we need ensure that Vite's port match the container port and force the server to reload in case of changes
 
-- Add this lines to *vite.config.ts*:
+- Add these lines to *vite.config.ts*:
 
 ```bash
  server:{
